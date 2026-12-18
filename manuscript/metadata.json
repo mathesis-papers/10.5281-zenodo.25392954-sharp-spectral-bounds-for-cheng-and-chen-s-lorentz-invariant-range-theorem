@@ -1,0 +1,15 @@
+{
+  "id": "cheng-chen-lorentz-invariant-range",
+  "revision": 2,
+  "problem_ids": ["lorentzrange"],
+  "topic": "The odd-qubit Lorentz-invariant range at prescribed spectrum and sharp bounds at prescribed purity",
+  "title": "Sharp spectral bounds for Cheng and Chen's Lorentz-invariant range theorem",
+  "creators": [
+    {"name": "Haobo Ma", "affiliation": "ChronoAI Pte Ltd, Singapore"},
+    {"name": "Wenlin Zhang", "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore"}
+  ],
+  "abstract": "We extend Cheng and Chen's range theorem (arXiv:2605.19530v3, 25 November 2026, Section 3.3, Theorem 25, p. 15), which settles their Conjecture 24 (arXiv:2605.19530v1, 19 May 2026, and v2, Section 3.3, p. 14 in both versions) that the odd-qubit Lorentz invariant I_rho has range [-1/2,0]. At a fixed spectrum, pairing neighboring eigenvalues in decreasing order maximizes -I_rho, and pairing opposite ends minimizes it. Every intermediate value occurs. At fixed purity P = Tr rho^2 in dimension d, the sharp bounds are max{0,2/d-P} <= -I_rho <= min{P,1-P}.",
+  "summary": "The linked Lean declaration gives the unrestricted odd-qubit range. The note gives written proofs of the spectral interval, sharp purity bounds, endpoint classifications and exact ranges at every rank in either parity.",
+  "license": "cc-by-4.0",
+  "evidence_url": "https://github.com/the-omega-institute/trureturing/blob/d73267bacb7cde6604fdaee3818fa517d9ced843/D5/S3/Quantum/Entanglement/Lorentz/ChengChenLorentzInvariantRange.lean#L306"
+}

@@ -1,0 +1,256 @@
+{
+  "nodes": [
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s1",
+      "contributor": null,
+      "identity": "collected:cheng-chen-lorentz-invariant-range:2:s1",
+      "kind": "paper",
+      "label": "Theorem",
+      "lean_source": {
+        "revision": "d73267bacb7cde6604fdaee3818fa517d9ced843",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/d73267bacb7cde6604fdaee3818fa517d9ced843/D5/S3/Quantum/Entanglement/Lorentz/ChengChenLorentzInvariantRange.lean#L306"
+      },
+      "lineage": "collected:cheng-chen-lorentz-invariant-range:s1",
+      "macros": {
+        "\\Tr": "\\operatorname{Tr}",
+        "\\id": "\\mathbf 1",
+        "\\rank": "\\operatorname{rank}",
+        "\\supp": "\\operatorname{supp}"
+      },
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "cheng-chen-lorentz-invariant-range",
+      "scope": "in_scope",
+      "statement": "For every odd integer $n\\geq1$, the invariant \\eqref{eq:def} is real and\nhas range exactly $[-1/2,0]$ on the density matrices on $\\mathcal H_n$.\nMore precisely,\n\\begin{equation}\n 0\\leq-I_\\rho=\\Tr(\\rho B)\\leq\\min\\{P,1-P\\}\\leq\\tfrac12.\n\\end{equation}\nThe bound $-I_\\rho\\leq\\min\\{P,1-P\\}$ is attained at every admissible\npurity $P\\in[2^{-n},1]$.\nThe minimum $I_\\rho=-1/2$ holds if and only if, for some unit vector $v$,\n\\begin{equation}\n \\rho=\\tfrac12\\bigl(vv^*+(\\Theta v)(\\Theta v)^*\\bigr).\n\\end{equation}\nThe maximum $I_\\rho=0$ holds if and only if\n\\begin{equation}\n \\supp\\rho\\ \\perp\\ \\Theta(\\supp\\rho).\n\\end{equation}\nConsequently a state with zero invariant has rank at most $2^{n-1}$,\nand this rank bound is attained.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Sharp spectral bounds for Cheng and Chen's Lorentz-invariant range theorem",
+      "toolchain": null,
+      "version": 2,
+      "work": "cheng-chen-lorentz-invariant-range"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s2",
+      "contributor": null,
+      "identity": "collected:cheng-chen-lorentz-invariant-range:2:s2",
+      "kind": "paper",
+      "label": "Lemma",
+      "lean_source": {
+        "revision": "d73267bacb7cde6604fdaee3818fa517d9ced843",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/d73267bacb7cde6604fdaee3818fa517d9ced843/D5/S3/Quantum/Entanglement/Lorentz/ChengChenLorentzInvariantRange.lean#L306"
+      },
+      "lineage": "collected:cheng-chen-lorentz-invariant-range:s2",
+      "macros": {
+        "\\Tr": "\\operatorname{Tr}",
+        "\\id": "\\mathbf 1",
+        "\\rank": "\\operatorname{rank}",
+        "\\supp": "\\operatorname{supp}"
+      },
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "cheng-chen-lorentz-invariant-range",
+      "scope": "in_scope",
+      "statement": "Let $E$ be a complex unitary matrix satisfying $E^T=-E$, and let $A$ be a\ndensity matrix. Then $B_E=EA^T E^*$ is a density matrix with\n$\\Tr B_E^2=\\Tr A^2$, and\n\\begin{equation}\n \\id-A-B_E\\ \\geq\\ 0.\n\\end{equation}",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Sharp spectral bounds for Cheng and Chen's Lorentz-invariant range theorem",
+      "toolchain": null,
+      "version": 2,
+      "work": "cheng-chen-lorentz-invariant-range"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s3",
+      "contributor": null,
+      "identity": "collected:cheng-chen-lorentz-invariant-range:2:s3",
+      "kind": "paper",
+      "label": "Theorem",
+      "lean_source": {
+        "revision": "d73267bacb7cde6604fdaee3818fa517d9ced843",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/d73267bacb7cde6604fdaee3818fa517d9ced843/D5/S3/Quantum/Entanglement/Lorentz/ChengChenLorentzInvariantRange.lean#L306"
+      },
+      "lineage": "collected:cheng-chen-lorentz-invariant-range:s3",
+      "macros": {
+        "\\Tr": "\\operatorname{Tr}",
+        "\\id": "\\mathbf 1",
+        "\\rank": "\\operatorname{rank}",
+        "\\supp": "\\operatorname{supp}"
+      },
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "cheng-chen-lorentz-invariant-range",
+      "scope": "in_scope",
+      "statement": "Let $n$ be a positive odd integer, let $d=2^n$, and fix eigenvalues\n$\\lambda_1\\geq\\cdots\\geq\\lambda_d\\geq 0$ with $\\sum_i\\lambda_i=1$.\nAmong states with this spectrum, the range of $-I_\\rho$ is\n\\begin{equation}\n \\left[2\\sum_{k=1}^{d/2}\\lambda_k\\lambda_{d+1-k},\\quad\n       2\\sum_{k=1}^{d/2}\\lambda_{2k-1}\\lambda_{2k}\\right].\n\\end{equation}",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Sharp spectral bounds for Cheng and Chen's Lorentz-invariant range theorem",
+      "toolchain": null,
+      "version": 2,
+      "work": "cheng-chen-lorentz-invariant-range"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s4",
+      "contributor": null,
+      "identity": "collected:cheng-chen-lorentz-invariant-range:2:s4",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "d73267bacb7cde6604fdaee3818fa517d9ced843",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/d73267bacb7cde6604fdaee3818fa517d9ced843/D5/S3/Quantum/Entanglement/Lorentz/ChengChenLorentzInvariantRange.lean#L306"
+      },
+      "lineage": "collected:cheng-chen-lorentz-invariant-range:s4",
+      "macros": {
+        "\\Tr": "\\operatorname{Tr}",
+        "\\id": "\\mathbf 1",
+        "\\rank": "\\operatorname{rank}",
+        "\\supp": "\\operatorname{supp}"
+      },
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "cheng-chen-lorentz-invariant-range",
+      "scope": "in_scope",
+      "statement": "For odd $n$ and $d=2^n$, at each purity $P\\in[1/d,1]$ the minimum of\n$-I_\\rho$ is $\\max\\{0,2/d-P\\}$. Together with\nTheorem~\\ref{thm:main}, this gives both sharp bounds at every purity.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Sharp spectral bounds for Cheng and Chen's Lorentz-invariant range theorem",
+      "toolchain": null,
+      "version": 2,
+      "work": "cheng-chen-lorentz-invariant-range"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s5",
+      "contributor": null,
+      "identity": "collected:cheng-chen-lorentz-invariant-range:2:s5",
+      "kind": "paper",
+      "label": "Proposition",
+      "lean_source": {
+        "revision": "d73267bacb7cde6604fdaee3818fa517d9ced843",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/d73267bacb7cde6604fdaee3818fa517d9ced843/D5/S3/Quantum/Entanglement/Lorentz/ChengChenLorentzInvariantRange.lean#L306"
+      },
+      "lineage": "collected:cheng-chen-lorentz-invariant-range:s5",
+      "macros": {
+        "\\Tr": "\\operatorname{Tr}",
+        "\\id": "\\mathbf 1",
+        "\\rank": "\\operatorname{rank}",
+        "\\supp": "\\operatorname{supp}"
+      },
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "cheng-chen-lorentz-invariant-range",
+      "scope": "in_scope",
+      "statement": "For even $n\\geq2$, the range of $I_\\rho$ is $[0,1]$, already on pure\nstates, and the range restricted to rank-two states is $[0,1)$.\nFor odd $n$, every pure state has invariant zero. Among rank-two\nstates the range is $[-1/2,0]$ for odd $n\\geq3$, and $[-1/2,0)$ for $n=1$.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Sharp spectral bounds for Cheng and Chen's Lorentz-invariant range theorem",
+      "toolchain": null,
+      "version": 2,
+      "work": "cheng-chen-lorentz-invariant-range"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s6",
+      "contributor": null,
+      "identity": "collected:cheng-chen-lorentz-invariant-range:2:s6",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "d73267bacb7cde6604fdaee3818fa517d9ced843",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/d73267bacb7cde6604fdaee3818fa517d9ced843/D5/S3/Quantum/Entanglement/Lorentz/ChengChenLorentzInvariantRange.lean#L306"
+      },
+      "lineage": "collected:cheng-chen-lorentz-invariant-range:s6",
+      "macros": {
+        "\\Tr": "\\operatorname{Tr}",
+        "\\id": "\\mathbf 1",
+        "\\rank": "\\operatorname{rank}",
+        "\\supp": "\\operatorname{supp}"
+      },
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "cheng-chen-lorentz-invariant-range",
+      "scope": "in_scope",
+      "statement": "Fix $n$ and $3\\leq r\\leq 2^n$. At rank exactly $r$, the range of $I_\\rho$\nfor odd $n$ is $(-1/2,0]$ if $r\\leq 2^{n-1}$ and $(-1/2,0)$ otherwise.\nFor even $n$ the range is $[0,1)$ if $r\\leq 2^{n-1}$ and $(0,1)$ otherwise.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Sharp spectral bounds for Cheng and Chen's Lorentz-invariant range theorem",
+      "toolchain": null,
+      "version": 2,
+      "work": "cheng-chen-lorentz-invariant-range"
+    }
+  ]
+}

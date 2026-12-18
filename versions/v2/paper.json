@@ -1,0 +1,69 @@
+{
+  "files": {
+    "pdf": {
+      "bytes": 88375,
+      "matches_public": true,
+      "path": "paper.pdf",
+      "public_sha256": "89d25695e852aa299797e284458bbb8ebf3f19ac7268369cdccdeb18b5901562",
+      "sha256": "89d25695e852aa299797e284458bbb8ebf3f19ac7268369cdccdeb18b5901562"
+    },
+    "source": {
+      "bytes": 10719,
+      "matches_public": true,
+      "path": "source.archive",
+      "public_sha256": "68ea240f906d18e02c723ffe85df646b69abd75cda2811bb2e2fe4c2ca14dc0c",
+      "sha256": "68ea240f906d18e02c723ffe85df646b69abd75cda2811bb2e2fe4c2ca14dc0c"
+    }
+  },
+  "source_identity": "Mathesis public projection",
+  "work": {
+    "abstract_text": "We extend Cheng and Chen's range theorem (arXiv:2605.19530v3, 25 November 2026, Section 3.3, Theorem 25, p. 15), which settles their Conjecture 24 (arXiv:2605.19530v1, 19 May 2026, and v2, Section 3.3, p. 14 in both versions) that the odd-qubit Lorentz invariant I_rho has range [-1/2,0]. At a fixed spectrum, pairing neighboring eigenvalues in decreasing order maximizes -I_rho, and pairing opposite ends minimizes it. Every intermediate value occurs. At fixed purity P = Tr rho^2 in dimension d, the sharp bounds are max{0,2/d-P} <= -I_rho <= min{P,1-P}.",
+    "authors": [
+      {
+        "affiliation": "ChronoAI Pte Ltd, Singapore",
+        "name": "Haobo Ma"
+      },
+      {
+        "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+        "name": "Wenlin Zhang"
+      }
+    ],
+    "concept_doi": null,
+    "current_version": 2,
+    "doi": null,
+    "kind": "note",
+    "lean_source": {
+      "revision": "d73267bacb7cde6604fdaee3818fa517d9ced843",
+      "url": "https://github.com/the-omega-institute/trureturing/blob/d73267bacb7cde6604fdaee3818fa517d9ced843/D5/S3/Quantum/Entanglement/Lorentz/ChengChenLorentzInvariantRange.lean#L306"
+    },
+    "license": "CC-BY-4.0",
+    "msc": [],
+    "pdf": {
+      "bytes": 88375,
+      "sha256": "89d25695e852aa299797e284458bbb8ebf3f19ac7268369cdccdeb18b5901562",
+      "url": "/api/v1/collected-papers/cheng-chen-lorentz-invariant-range/files/pdf?version=2"
+    },
+    "previous_version": null,
+    "publication": "public",
+    "published_on": "2026-12-18T21:03:11.448359202Z",
+    "record": "cheng-chen-lorentz-invariant-range",
+    "repository_name": "10.5281-zenodo.25392954-sharp-spectral-bounds-for-cheng-and-chen-s-lorentz-invariant-range-theorem",
+    "source": {
+      "bytes": 10719,
+      "sha256": "68ea240f906d18e02c723ffe85df646b69abd75cda2811bb2e2fe4c2ca14dc0c",
+      "url": "/api/v1/collected-papers/cheng-chen-lorentz-invariant-range/files/source?version=2"
+    },
+    "title": "Sharp spectral bounds for Cheng and Chen's Lorentz-invariant range theorem",
+    "versions": [
+      {
+        "changelog": null,
+        "previous_version": null,
+        "published_on": "2026-12-18T21:03:11.448359202Z",
+        "revision": "2",
+        "version": 2,
+        "version_label": null
+      }
+    ],
+    "work": "cheng-chen-lorentz-invariant-range"
+  }
+}
