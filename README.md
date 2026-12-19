@@ -5,13 +5,15 @@
 We extend Cheng and Chen's range theorem (arXiv:2605.19530v3, 25 November 2026, Section 3.3, Theorem 25, p. 15), which settles their Conjecture 24 (arXiv:2605.19530v1, 19 May 2026, and v2, Section 3.3, p. 14 in both versions) that the odd-qubit Lorentz invariant I_rho has range [-1/2,0]. At a fixed spectrum, pairing neighboring eigenvalues in decreasing order maximizes -I_rho, and pairing opposite ends minimizes it. Every intermediate value occurs. At fixed purity P = Tr rho^2 in dimension d, the sharp bounds are max{0,2/d-P} <= -I_rho <= min{P,1-P}.
 
 - PDF: [frozen public file](paper.pdf)
+- DOI: [https://doi.org/10.5281/zenodo.25392955](https://doi.org/10.5281/zenodo.25392955)
+- Concept DOI: [https://doi.org/10.5281/zenodo.25392954](https://doi.org/10.5281/zenodo.25392954)
 - License: CC-BY-4.0
 - Version: 2
 - Mathesis record: [cheng-chen-lorentz-invariant-range](https://mathesis-omega-research.apps.chrono-ai.fun/papers/cheng-chen-lorentz-invariant-range?version=2)
 
 ## How to cite
 
-Haobo Ma, Wenlin Zhang (2026). Sharp spectral bounds for Cheng and Chen's Lorentz-invariant range theorem. Mathesis, version 2. https://mathesis-omega-research.apps.chrono-ai.fun/papers/cheng-chen-lorentz-invariant-range?version=2
+Haobo Ma, Wenlin Zhang (2026). Sharp spectral bounds for Cheng and Chen's Lorentz-invariant range theorem. Mathesis, version 2. https://doi.org/10.5281/zenodo.25392955
 
 ## Statement progress
 
